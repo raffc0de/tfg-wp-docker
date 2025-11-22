@@ -1,0 +1,8 @@
+.env
+
+/wordpress/*
+!/wordpress/wp-content/
+
+/wordpress/wp-content/uploads/
+/wordpress/wp-content/upgrade/
+/wordpress/wp-content/languages/
